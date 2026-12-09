@@ -1,0 +1,1 @@
+{"root":["./src/App.tsx","./src/ContractorForm.tsx","./src/PaymentForm.tsx","./src/PaymentsTable.tsx","./src/SummaryCards.tsx","./src/api.ts","./src/main.tsx","./src/types.ts","./src/usePaymentsData.ts"],"version":"5.9.3"}
